@@ -355,6 +355,7 @@
 | 历史研习社 | [https://plink.anyfeeder.com/weixin/mingqinghistory](https://plink.anyfeeder.com/weixin/mingqinghistory) | [查看](https://www.ifeed.cc/discover?q=plink.anyfeeder.com/weixin/mingqinghistory) | 
 | 简书: 热门 | [https://plink.anyfeeder.com/jianshu/trending/weekly](https://plink.anyfeeder.com/jianshu/trending/weekly) | [查看](https://www.ifeed.cc/discover?q=plink.anyfeeder.com/jianshu/trending/weekly) | 
 | 界面新闻: 财经 | [https://plink.anyfeeder.com/jiemian/finance](https://plink.anyfeeder.com/jiemian/finance) | [查看](https://www.ifeed.cc/discover?q=plink.anyfeeder.com/jiemian/finance) | 
+| Lynx 的技术博客 | [https://blog.lynxflow.co/categories/deep-research/index.xml](https://blog.lynxflow.co/categories/deep-research/index.xml) | [查看](https://blog.lynxflow.co/) |
 
 
 ## 播客优质RSS源
